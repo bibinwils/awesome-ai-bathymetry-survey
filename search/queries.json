@@ -1,0 +1,46 @@
+{
+ "since": "2015-01-01",
+ "until": "2026-12-20",
+ "queries": [
+  {
+   "id": "Q1",
+   "arxiv": "(all:bathymetry OR all:\"water depth\") AND (all:Sentinel-2 OR all:Landsat OR all:multispectral OR all:hyperspectral) AND (all:\"deep learning\" OR all:\"neural network\" OR all:\"machine learning\" OR all:\"random forest\")",
+   "openalex": "satellite-derived bathymetry Sentinel-2 deep learning neural network"
+  },
+  {
+   "id": "Q2",
+   "arxiv": "(all:ICESat-2 OR all:ATL03 OR all:ATL24 OR all:\"photon-counting\") AND (all:bathymetry OR all:seafloor OR all:nearshore)",
+   "openalex": "ICESat-2 bathymetry photon ATL24 nearshore satellite-derived"
+  },
+  {
+   "id": "Q3",
+   "arxiv": "(all:SAR OR all:Sentinel-1 OR all:\"wave kinematics\" OR all:swell OR all:video) AND (all:bathymetry OR all:\"water depth\") AND (all:inversion OR all:\"deep learning\" OR all:\"neural network\")",
+   "openalex": "SAR wave kinematics video nearshore bathymetry inversion deep learning"
+  },
+  {
+   "id": "Q4",
+   "arxiv": "(all:UAV OR all:drone OR all:\"structure from motion\" OR all:photogrammetry OR all:lidar) AND (all:bathymetry OR all:\"shallow water\") AND (all:refraction OR all:\"deep learning\" OR all:\"neural radiance\")",
+   "openalex": "UAV photogrammetry refraction lidar shallow water bathymetry learning"
+  },
+  {
+   "id": "Q5",
+   "arxiv": "(all:USV OR all:ASV OR all:\"surface vessel\" OR all:multibeam OR all:\"single-beam\" OR all:sidescan OR all:\"side-scan\") AND (all:bathymetry OR all:bathymetric) AND (all:learning OR all:\"Gaussian process\" OR all:adaptive)",
+   "openalex": "uncrewed surface vessel multibeam single-beam bathymetry machine learning adaptive sampling"
+  },
+  {
+   "id": "Q6",
+   "arxiv": "all:bathymetry AND (all:\"physics-informed\" OR all:\"radiative transfer\" OR all:\"domain adaptation\" OR all:transfer OR all:\"foundation model\" OR all:pretraining)",
+   "openalex": "physics-informed transferable bathymetry domain adaptation foundation model remote sensing"
+  },
+  {
+   "id": "Q7",
+   "arxiv": "all:bathymetry AND (all:uncertainty OR all:conformal OR all:\"Monte Carlo dropout\" OR all:ensemble OR all:\"IHO S-44\" OR all:\"total vertical uncertainty\")",
+   "openalex": "satellite-derived bathymetry uncertainty total vertical uncertainty IHO S-44"
+  },
+  {
+   "id": "Q8",
+   "arxiv": "(all:bathymetry OR all:\"water depth\") AND (all:turbid OR all:river OR all:lake OR all:reservoir OR all:\"change detection\")",
+   "openalex": "bathymetry turbid river lake reservoir remote sensing deep learning change"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+"# Table 5. Cross-platform fusion patterns, with the platform that supplies labels or priors and the main risk of each."
+Pattern,Label or prior platform,Input platform,Representative work,Main risk
+Photon-to-pixel label transfer (F1),ICESat-2,"Sentinel-2, Landsat","[15], [16], [57], [58], [61], [124], [125]",Depth truncation; track-wise leakage; tide mismatch
+Sonar-to-pixel label transfer (F1),"USV/ASV, small boat",Sentinel-2,"[21], [35]",Line sampling; water-level change
+Lidar-to-image label transfer (F1),Airborne or UAV lidar,"Aerial, SPOT-6, Sentinel-2","[23], [26], [27]",Lidar gaps in turbid or vegetated water; resolution gap
+Photogrammetry-to-spectral label transfer (F1),UAV structure from motion,UAV RGB,[127],Labels only where the bed is textured
+Simulation-to-image supervision (S6),Radiative-transfer or wave simulator,"Sentinel-2, shore video","[20], [121], [130]",Gap between simulated and real scenes
+Multi-resolution input fusion (F2/F3),Lidar,Aerial + SPOT-6 + Sentinel-2,Enabled by [23]; no learned depth study found,Co-registration; resolution mismatch
+Optical and wave-based combination (F2 to F5),Physics; ICESat-2; survey,Optical bands + wave kinematics or SAR,"[41], [42], [154], [129], [153]",Conflicting estimates; selection logic
+"Temporal aggregation (F2 for composites, F4 for predictions)","Survey, sonar, lidar or ICESat-2",Many Sentinel-2 passes,"[24], [35], [61], [144], [136]",Seabed change over the stack
+Physics-constrained hybrid (F5),ICESat-2,"Sentinel-2 or EnMAP, with slope, prior depth or optical-property inputs","[25], [122], [123], [126]",Simplified radiative transfer; clear-water assumption

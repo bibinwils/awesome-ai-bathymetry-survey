@@ -1,0 +1,12 @@
+"# Table 8. The ten SOUNDCHECK items, what each asks authors to report, and why."
+Letter,Requirement,What to report,Why
+S,Spatially blocked splits,"Hold out whole blocks, ICESat-2 tracks, survey lines or sites; state block size and buffer","Random splits inflate accuracy through spatial autocorrelation [51], [101]"
+O,Optical and environmental strata,"Kd(490) or Secchi depth, turbidity class, bottom type, wave climate; errors per stratum","Clarity and bottom type set the ceiling of optical methods [11], [14]"
+U,Uncertainty,Per-pixel uncertainty; calibration (coverage of nominal intervals); propagation of label uncertainty,"Hydrographic use requires uncertainty, not only RMSE [6], [39]; uncalibrated indices can mislead [160]"
+N,Noise and provenance of labels,"Label platform (S axis), processing chain, label uncertainty, time gap between labels and inputs",Label errors enter models silently in F1 transfer (Section 11.1); ATL24 now supplies uncertainty estimates [107]
+D,Datum and tide,Vertical datum of labels and outputs; tide or water-level reduction; acquisition times,Datum mismatches create biases learned as signal [61]
+C-t,Cross-domain transfer,"At least one cross-site, cross-sensor or cross-time test with no target labels, plus a few-shot variant","In-site accuracy overstates operational accuracy [24], [60]"
+H,Hydrographic standards,Share of points meeting IHO S-44 total vertical uncertainty for a stated order; zone-of-confidence equivalent,"Links ML metrics to how charts are judged [6], [37], [61], [101], [109]"
+E,Error by depth bins,"Bias, MAE, RMSE per depth bin (for example 0 to 2, 2 to 5, 5 to 10, 10 to 20, over 20 m), relative error, depth range, extinction-depth mask",Absolute RMSE favours shallow sites (Section 12.3)
+C-b,Comparison with baselines,Stumpf or Lyzenga model and a random forest on the same splits and labels,"Shows what learning adds over calibrated physics [8], [24]"
+K,Keep it open and costed,"Code, splits, trained weights; training and inference cost; model size and on-board feasibility","Reproducibility and deployment on USV, UAV or satellite [1]"

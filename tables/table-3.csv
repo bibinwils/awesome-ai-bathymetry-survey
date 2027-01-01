@@ -1,0 +1,11 @@
+# Table 3. Platform characteristics that matter for learning.
+Platform,Example sensors,Ground sampling,Coverage and revisit,Depth information,Typical role in AI pipelines
+Free multispectral satellites,"Sentinel-2 MSI, Landsat 8/9 OLI",10 to 30 m,Global; about 5 days (Sentinel-2 pair) and 8 to 16 days (Landsat),"Indirect, via attenuation or wave kinematics",Wall-to-wall input; multi-temporal stacks
+Commercial optical satellites,"WorldView-2/3, SPOT-6/7, PlanetScope","About 1.2 to 6 m (PlanetScope about 3 m, daily)",Tasked or near-daily,"Indirect; stereo for very shallow, clear water [64]",High-resolution input; super-resolution targets
+Satellite photon lidar,ICESat-2 ATLAS,Nominal footprint about 17 m; about 0.7 m along-track spacing; 6 beams in 3 pairs [12]-[14],"Global, sparse tracks; 91-day repeat",Direct ranging along tracks,Sparse label source for SDB; validation
+SAR,"Sentinel-1, TerraSAR-X, COSMO-SkyMed",About 1 to 20 m,"Day and night, all weather","Indirect, via current-topography modulation and swell",Input in turbid water; wave-based inversion
+Shore and drone video,"Argus-type stations, UAV video",Sub-metre,Local; continuous,"Indirect, via wave celerity [18]",Surf-zone bathymetry and change
+UAV photogrammetry,RGB and multispectral cameras,1 to 10 cm,Hectares to a few km² per flight,Direct (refraction-corrected stereo) or indirect (spectral),Dense local labels; high-resolution input [26]-[30]
+Airborne and UAV lidar,Topobathymetric green lidar,Decimetre to metre point spacing,Tens to hundreds of km² per campaign,Direct ranging,"High-quality reference and labels [23], [31]"
+USV/ASV,"Single-beam, side-scan, multibeam sonar",Centimetre to metre along track; swath scales with depth,Lines or swaths; km per hour,"Direct acoustic ranging, clarity independent",Labels and reference in turbid or inland water; adaptive sampling [47]
+Crewed hydrographic survey,"Multibeam, lidar",Varies,Expensive; standards-compliant,Direct,Ground truth for evaluation [6]

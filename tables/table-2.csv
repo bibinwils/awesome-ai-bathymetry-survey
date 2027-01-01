@@ -1,0 +1,8 @@
+# Table 2. Cross-platform error budget by measurement principle. Depth ranges are indicative values from the cited sources and depend strongly on site conditions.
+Principle,Typical platforms,Practical depth range,Dominant error sources,Clarity dependent?
+Passive optical,"Sentinel-2, Landsat, PlanetScope, WorldView, aerial, UAV multispectral",0 to about 20 to 30 m in clear water; a few metres in turbid water,"Bottom albedo, inherent optical properties, atmosphere, glint, tide at acquisition","Yes, strongly"
+Photon lidar,ICESat-2 ATLAS,0 to about 38 m in very clear water [14],"Solar background, refraction, surface waves, sparse along-track sampling",Yes
+Waveform lidar,Airborne and UAV topobathymetric lidar,Up to about 2 to 3 Secchi depths [31],"Surface detection, refraction, turbidity, vegetation",Yes
+Through-water photogrammetry,UAV and aerial RGB,"0 to about 5 m, and to about 14 m in very clear water, over a textured bottom [27], [30]","Refraction, waves, sun glint, texture-poor beds",Yes
+Wave kinematics,"Sentinel-2, SAR, shore video","A few metres to several tens of metres, with swell","Wave spectrum estimation, currents, non-linearity",No
+Acoustic,"USV/ASV, crewed launch",From below about 0.5 m to full ocean depth,"Sound speed, motion, positioning, tide and datum",No

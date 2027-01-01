@@ -1,0 +1,29 @@
+"# Table 7. Reported accuracy across platforms, as reported by the authors and not re-run. Rows are not directly comparable, because sites, depth ranges, reference data and validation splits differ. The rows after [101] rest mainly on the abstracts of 2021 to 2026 studies, with details from the full text for some; n/r means not reported in the material read."
+Ref,Method and platforms,Site,Depth range,Reported accuracy
+[14],"ICESat-2, refraction-corrected, vs airborne lidar","St. Thomas, US Virgin Islands",Seafloor detected to about 38 m across sites,RMSE 0.43 to 0.60 m (1 m grid)
+[58],"Sentinel-2 SVR trained on ICESat-2, vs CZMIL","East Pass, Florida",Shallow inlet,RMSE 0.35 m between beams; 1.03 m full area
+[16],Sentinel-2 Lyzenga model (cluster-based at two sites) trained on ICESat-2,Bermuda; Biscayne Bay; Crete,Site dependent,"RMSE 2.62; 0.83; 2.19 m (about 10%, 17% and 10% of maximum depth)"
+[61],Sentinel-2 semi-empirical composite trained on ICESat-2,Six South China Sea reefs,0 to 15 m,RMSE 0.50 to 0.90 m; potentially ZOC C in 0 to 8 m
+[25],"SA-PINN, Sentinel-2 + ICESat-2, vs airborne lidar and photon depths",Culebra; Maui; Molokai,"Clear, optically shallow",RMSE 1.36; 2.91; 1.34 m
+[23],"Modified U-Net, aerial / SPOT-6 / Sentinel-2",Agia Napa,To about 30 m,RMSE 0.616 / 0.718 / 1.068 m
+[23],"Modified U-Net, aerial / SPOT-6 / Sentinel-2",Puck Lagoon,To about 10.6 m,RMSE 0.298 / 0.817 / 0.907 m
+[24],"ResNet, EfficientNet, ConvNeXt on Sentinel-2",Pratas and Great Barrier Reef (within region); Ashmore and Cartier (across regions),0 to 20 m,"Within region 1.15 to 1.92 m (best 0.26 m at 3 m or less); across regions, default loss, 2.46 to 2.98 m for the best network, up to 4.49 m for others (random forest 2.99 to 3.78 m)"
+[24],Same networks on aerial RGB,"MagicBathyNet, both sites pooled",0 to 16 m,RMSE 0.19 to 0.22 m
+[60],Swin-BathyUNet on Sentinel-2,Agia Napa,MagicBathyNet range,Best RMSE 1.243 m (masked MAE loss)
+[20],U-Net / ResNet on synthetic wave stacks,Simulated,To about 70 m,2D RMSE 2.96 / 3.06 m
+[65],Autonomous hovercraft single-beam sonar vs Canadian Hydrographic Service multibeam and lidar bathymetry,"Northwest Arm, Halifax, Nova Scotia",Under 5 m,MAE 0.42 m; RMSE 0.53 m
+[98],"OceanMAE (Sentinel-2 ocean pretraining), fully fine-tuned on MagicBathyNet Sentinel-2",Agia Napa; Puck Lagoon,MagicBathyNet range,RMSE 0.637; 0.757 m (benchmark U-Net 1.068; 0.907 m)
+[101],"Stumpf, Lyzenga, LightGBM and U-Net ensemble on Sentinel-2, vs multibeam",Six Abu Dhabi port areas,0 to about 11 m (seabed not resolved deeper),"LightGBM RMSE 0.57 m (random split), 1.30 m (spatial blocks); unseen sites: Stumpf 1.45, LightGBM 1.66, U-Net 1.77 m (leave-region-out)"
+[108],ICESat-2 ATL24 vs multibeam surveys,Ballyteige Bay; Whangaroa Harbour; Mudjimba Island,About 5 to 25 m,RMSD 0.34; 0.78; 0.89 m (R² above 0.95)
+[147],ICESat-2 photon depths in lakes vs in-situ data,Tibetan Plateau validation lakes,Lakes shallower than 16.5 m,RMSE 0.69 m
+[155],UAV multi-view stereo and hyperspectral estimator calibrated to acoustics,Norwegian coastal site,Under 6 m,MAE 0.14 m (stereo); 0.10 m (spectral)
+[139],"MuSRFM, multi-scale fusion of Sentinel-2 L2A",St. Croix (training); other Caribbean and Pacific islands,0 to 25 m,"Test RMSE 0.81 m at St. Croix; without fine-tuning 1.39 m (Vieques), 1.69 m (Oahu), 1.80 m (Saipan and Tinian), 3.19 m (Kauai)"
+[142],"PhysFormer, transformer with semi-analytical reflectance branch",French Frigate Shoals (training); Saipan and Zhongye Reef (no fine-tuning),To about 30 m,RMSE 0.83 m (0.91 m at 20 to 30 m); 1.41 and 1.73 m without fine-tuning
+[126],"PhyResNet, Sentinel-2 + ICESat-2, no target-domain labels, vs held-out ICESat-2 depths",Three regions,To about 30 m,Mean RMSE 1.60 m across time and 1.73 m across space; 2.15 and 2.55 m at 20 to 30 m
+[121],"XGBoost trained on radiative-transfer simulations, Sentinel-2, no site calibration",20 sites vs ATL24,"Case-1 optically shallow water, under 20 m",RMSE 0.75 m; median absolute percentage error 26.13%
+[120],CNN on nine-scene Sentinel-2 stacks with Monte Carlo dropout,"Qeshm Island, Persian Gulf",To about 24 m (test set),RMSE 1.10 m on 428 soundings (random forest 1.45 m; empirical model 2.18 m)
+[143],"RivDepth, satellite bands plus an optical suspended-sediment proxy",Lower Yellow River,n/r,RMSE 0.456 m; MAE 0.228 m (random split within the same cross-sections)
+[109],Bathysat radiative-transfer chain with propagated uncertainty,Five test sites,Cut-off depths 5 to 15 m,RMSE 0.5 to 1.5 m
+[130],"FCN pre-trained on Boussinesq simulations, fine-tuned on tower-camera imagery","Duck, North Carolina (held-out year)",To 6.7 m,RMSE 0.37 m
+[152],cBathy on SkySat satellite video,"Duck, North Carolina",n/r,RMSE 0.50 to 0.59 m
+[151],"S2Shores wave inversion of Sentinel-2, global 1 km grid",Regions with multibeam or chart depths,10 to 40 m (retrievals to 60 m),RMSE 2 to 5 m
